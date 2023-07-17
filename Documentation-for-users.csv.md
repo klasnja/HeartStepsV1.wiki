@@ -1,4 +1,4 @@
-`users.csv` is a 37x120 data frame that contains demographic information on the participants as well as the results of the intake and exit surveys. Participants were interviewed before the study and after completing it. The exit survey re-administers the activity choice index, self-efficacy for physical activity and the IPAQ. 
+`users.csv` is a 37x120 data frame that contains demographic information on the participants as well as the results of the intake and exit surveys. Participants were interviewed before the study and after completing it. The exit survey re-administers the activity choice index, self-efficacy for physical activity and the [IPAQ](https://github.com/klasnja/HeartStepsV1/blob/main/surveys/IPAQ_English_self-admin_short.pdf). 
 
 The surveys collected data on the following topics:
 * Demographic data
@@ -11,6 +11,7 @@ The surveys collected data on the following topics:
 * International Physical Activity Questionnaire (IPAQ)(intake and exit)
 * **identifier**: user.index
 
+The baseline questionnaire is located [here](https://github.com/klasnja/HeartStepsV1/blob/main/surveys/HeartSteps%20baseline%20questionnaire.pdf).
 
 The references for the validated instruments included in the background questionnaire are as follows:
 
@@ -34,10 +35,10 @@ The self-efficacy for physical activity scale is the one described here:
 
 Parts of the background questionnaire not listed above were custom measures that we developed. 
 
-**PANES**
+[**PANES**](https://github.com/klasnja/HeartStepsV1/blob/main/surveys/PANES_survey.pdf)
 `Sallis, J. F., Kerr, J., Carlson, J. A., Norman, G. J., Saelens, B. E., Durant, N., & Ainsworth, B. E. (2010). Evaluating a brief self-report measure of neighborhood environments for physical activity research and surveillance: Physical Activity Neighborhood Environment Scale (PANES). J Phys Act Health, 7(4), 533–540.`
 
-**IPAQ**
+[**IPAQ**](https://github.com/klasnja/HeartStepsV1/blob/main/surveys/IPAQ_English_self-admin_short.pdf)
 `Hallal, P. C., & Victora, C. G. (2004). Reliability and validity of the International Physical Activity Questionnaire (IPAQ). Medicine and Science in Sports and Exercise, 36(3), 556.`
 
 
