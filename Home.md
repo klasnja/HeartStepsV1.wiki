@@ -71,8 +71,8 @@ The current dataset is based on `analysis.RData` and `csv.RData` retrieved from 
 
 ## The tables
 
-### [Users]
-[`users.csv`](https://github.com/klasnja/HeartStepsV1/wiki/Documentation-for-users.csv) is a 37x120 data frame that contains demographic information on the participants as well as the results of the intake and exit surveys. Participants were interviewed before the study and after completing it. The exit survey re-administers the activity choice index, self-efficacy for physical activity and the IPAQ. The surveys collected data on the following topics:
+### [Users](https://github.com/klasnja/HeartStepsV1/wiki/Documentation-for-users.csv)
+[`users.csv`](https://github.com/klasnja/HeartStepsV1/blob/main/data_files/users.csv) is a 37x120 data frame that contains demographic information on the participants as well as the results of the intake and exit surveys. Participants were interviewed before the study and after completing it. The exit survey re-administers the activity choice index, self-efficacy for physical activity and the IPAQ. The surveys collected data on the following topics:
 * Demographic data
 * Mobile phone use
 * Walking environment at work
