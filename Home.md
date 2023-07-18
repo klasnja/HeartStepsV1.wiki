@@ -96,7 +96,7 @@ This table includes the following data:
 * **identifier**: *user.index*, *ema.index* and *decision.index*
 
 ### [Steps](https://github.com/klasnja/HeartStepsV1/wiki/Documentation-for-jawbone.csv)
-Using the Jawbone tracker as well as the steps measured using the phone accelerometer ("Google fit"), a participant's steps were recorded throughout the intervention. The minute-by-minute steps are recorded in [`jbsteps.csv` and `gfsteps.csv`](https://github.com/klasnja/HeartStepsV1/wiki/Documentation-for-jawbone.csv), a 197,524x7 dataframe for steps from the Google Fit information and a 237,865x11 dataframe for steps from the  Jawbone tracker dataframe for each user for each minute.  
+Using the Jawbone tracker as well as the steps measured using the phone accelerometer ("Google fit"), a participant's steps were recorded throughout the intervention. The minute-by-minute steps are recorded in [`jbsteps.csv` and `gfsteps.csv`](https://github.com/klasnja/HeartStepsV1/wiki/Documentation-for-jawbone.csv), a 197,524x7 dataframe for steps from the Google Fit information and a 237,865x10 dataframe for steps from the  Jawbone tracker dataframe for each user for each minute.  
 
 **identifier**: *user.index*, *ema.index*, *decision.index* and *steps.utime*
 
